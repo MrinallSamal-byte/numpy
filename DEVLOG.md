@@ -1,3 +1,4 @@
 # Dev Log
 
 - 2025-12-29: Skimmed the project layout after a short break and listed the next small tasks.
+- 2025-12-30: Looked at the file structure again and wrote down a simpler way to describe it.
