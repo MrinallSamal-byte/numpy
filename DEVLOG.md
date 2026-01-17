@@ -5,3 +5,4 @@
 - 2026-01-05: Took a quick look at recent activity to decide what to do next.
 - 2026-01-12: Flagged a duplicate sentence in the docs for a future tidy-up.
 - 2026-01-13: Re-checked a detail in the docs and confirmed it is correct.
+- 2026-01-17: Read through the setup section once more and noted one sentence to simplify.
