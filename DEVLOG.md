@@ -14,3 +14,4 @@
 - 2026-02-09: Added a reminder to look at naming consistency in a future pass.
 - 2026-02-18: Followed up on a small question from earlier and noted the answer.
 - 2026-12-31: checked that the docs still match the current code.
+- 2026-01-22: Spent a few minutes outlining a clearer quick-start example.
