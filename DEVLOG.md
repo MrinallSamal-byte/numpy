@@ -8,3 +8,4 @@
 - 2026-01-17: Read through the setup section once more and noted one sentence to simplify.
 - 2026-01-19: Short review of the project's structure; nothing looked out of place.
 - 2026-01-24: Added a reminder to test the happy path again after the next change.
+- 2026-01-27: Checked the wording of a few headings; noted one to shorten.
