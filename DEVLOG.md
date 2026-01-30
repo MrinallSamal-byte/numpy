@@ -16,3 +16,4 @@
 - 2026-12-31: checked that the docs still match the current code.
 - 2026-01-22: Spent a few minutes outlining a clearer quick-start example.
 - 2026-01-26: Checked recent issues and bookmarked the ones that look quick to handle.
+- 2026-01-30: Logged a couple of edge cases to think about before touching the main flow.
