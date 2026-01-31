@@ -9,3 +9,4 @@
 - 2026-01-19: Short review of the project's structure; nothing looked out of place.
 - 2026-01-24: Added a reminder to test the happy path again after the next change.
 - 2026-01-27: Checked the wording of a few headings; noted one to shorten.
+- 2026-01-31: Checked the notes against the current state of the repo.
