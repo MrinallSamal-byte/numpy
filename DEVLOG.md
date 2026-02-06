@@ -18,3 +18,4 @@
 - 2026-01-26: Checked recent issues and bookmarked the ones that look quick to handle.
 - 2026-01-30: Logged a couple of edge cases to think about before touching the main flow.
 - 2026-02-03: Reviewed the recent layout tweaks and noted one spacing detail to revisit.
+- 2026-02-06: Short tidy-up of my personal notes for this repo.
