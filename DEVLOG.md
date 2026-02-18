@@ -12,3 +12,4 @@
 - 2026-01-31: Checked the notes against the current state of the repo.
 - 2026-02-04: Confirmed the local setup still matches what the README describes.
 - 2026-02-09: Added a reminder to look at naming consistency in a future pass.
+- 2026-02-18: Followed up on a small question from earlier and noted the answer.
