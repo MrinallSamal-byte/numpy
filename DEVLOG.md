@@ -22,3 +22,4 @@
 - 2026-02-23: Summarised what is in this repo for my own future reference.
 - 2026-04-14: Wrote a two-line reminder about a docs gap to fill later.
 - 2026-05-29: Small progress note: narrowed the next change down to a single file.
+- 2026-06-27: Kept the notes tight today; nothing major to report.
