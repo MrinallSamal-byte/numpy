@@ -23,3 +23,4 @@
 - 2026-04-14: Wrote a two-line reminder about a docs gap to fill later.
 - 2026-05-29: Small progress note: narrowed the next change down to a single file.
 - 2026-06-27: Kept the notes tight today; nothing major to report.
+- 2026-06-29: Quick skim of the recent work to make sure the notes are still accurate.
