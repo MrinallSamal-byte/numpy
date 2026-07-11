@@ -24,3 +24,4 @@
 - 2026-05-29: Small progress note: narrowed the next change down to a single file.
 - 2026-06-27: Kept the notes tight today; nothing major to report.
 - 2026-06-29: Quick skim of the recent work to make sure the notes are still accurate.
+- 2026-07-11: Small pause to sketch the next tweak on paper; details saved for later.
