@@ -27,3 +27,4 @@
 - 2026-07-11: Small pause to sketch the next tweak on paper; details saved for later.
 - 2026-07-17: Kept things short today: just a review pass and a note for next time.
 - 2026-09-04: Checked for leftover placeholders in the notes and flagged two for later.
+- 2026-09-29: Checked the build steps locally; everything behaved as expected.
