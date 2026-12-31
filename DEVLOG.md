@@ -13,3 +13,4 @@
 - 2026-02-04: Confirmed the local setup still matches what the README describes.
 - 2026-02-09: Added a reminder to look at naming consistency in a future pass.
 - 2026-02-18: Followed up on a small question from earlier and noted the answer.
+- 2026-12-31: checked that the docs still match the current code.
